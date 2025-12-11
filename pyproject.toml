@@ -56,7 +56,7 @@ Documentation = "https://github.com/example/control-sim/docs"
 Repository = "https://github.com/example/control-sim"
 
 [tool.setuptools]
-packages = ["sim", "control", "rl", "config"]
+packages = ["sim", "control", "rl", "config", "utils"]
 
 [tool.setuptools.package-data]
 config = ["*.yaml", "*.yml"]
